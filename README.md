@@ -113,6 +113,7 @@ This repository is a work in progress. New problems and topics will be added as 
 | [2029-stone-game-ix](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2029-stone-game-ix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -478,6 +479,7 @@ This repository is a work in progress. New problems and topics will be added as 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/1267-count-servers-that-communicate) |
+| [2097-valid-arrangement-of-pairs](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -586,6 +588,7 @@ This repository is a work in progress. New problems and topics will be added as 
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -652,4 +655,16 @@ This repository is a work in progress. New problems and topics will be added as 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
