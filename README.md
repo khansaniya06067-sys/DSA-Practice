@@ -380,6 +380,7 @@ This repository is a work in progress. New problems and topics will be added as 
 | [3863-minimum-operations-to-sort-a-string](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -409,6 +410,7 @@ This repository is a work in progress. New problems and topics will be added as 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Union-Find
 |  |
 | ------- |
