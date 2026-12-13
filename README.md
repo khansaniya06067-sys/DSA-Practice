@@ -361,6 +361,7 @@ This repository is a work in progress. New problems and topics will be added as 
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1844-replace-all-digits-with-characters](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/1927-sum-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
