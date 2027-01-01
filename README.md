@@ -350,6 +350,7 @@ This repository is a work in progress. New problems and topics will be added as 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -752,4 +753,8 @@ This repository is a work in progress. New problems and topics will be added as 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/khansaniya06067-sys/DSA-Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
